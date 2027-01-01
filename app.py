@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw, ImageFont, features
 BASE = os.path.dirname(os.path.abspath(__file__))
 LOGO = os.path.join(BASE, "assets", "logo.jpg")
 FONT_DIR = os.path.join(BASE, "assets", "fonts")
-KUFI_BOLD = os.path.join(FONT_DIR, "NotoKufiArabic-Bold.ttf")
+KUFI_BOLD = os.path.join(FONT_DIR, "NotoNaskhArabic-Bold.ttf")
 NASKH = os.path.join(FONT_DIR, "NotoNaskhArabic-Regular.ttf")
 NASKH_BOLD = os.path.join(FONT_DIR, "NotoNaskhArabic-Bold.ttf")
 
