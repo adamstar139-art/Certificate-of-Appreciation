@@ -1,4 +1,6 @@
 streamlit
-Pillow
-arabic-reshaper
-python-bidi
+pandas
+plotly
+openpyxl
+gspread
+google-auth
